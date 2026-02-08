@@ -1,0 +1,322 @@
+{
+  "storefront": {
+    "_id": "ef275b07-588b-4815-b5c4-0b85d79b387f",
+    "merchantId": "286ac2d6-3c23-4066-9090-dfae890a3bb6",
+    "deleted": false,
+    "name": "dev-alideneme",
+    "type": "STOREFRONT",
+    "domains": [
+      {
+        "_id": "a5027844-b969-4572-bbd3-d4478902a6b2",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "merchantDomainId": "",
+        "name": "dev-alideneme.ikas.shop",
+        "isDefault": true,
+        "id": "a5027844-b969-4572-bbd3-d4478902a6b2"
+      }
+    ],
+    "status": "READY",
+    "salesChannelId": "355098c1-06de-4940-979f-09eb68061321",
+    "mainStorefrontThemeId": "9f2b1c11-3718-44e9-a255-081c89c165f5",
+    "localizations": [
+      {
+        "_id": "3f85c991-32f6-404d-9153-27f818c4133a",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "Türkçe",
+        "isDefault": true,
+        "locale": "tr",
+        "id": "3f85c991-32f6-404d-9153-27f818c4133a"
+      }
+    ],
+    "routings": [
+      {
+        "_id": "47865b2b-d19e-44cd-8c91-125e39e9ee32",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "countryCodes": null,
+        "priceListId": null,
+        "locale": "tr",
+        "path": null,
+        "domain": null,
+        "id": "47865b2b-d19e-44cd-8c91-125e39e9ee32",
+        "currencyCode": "TRY",
+        "currencySymbol": "₺"
+      }
+    ],
+    "themes": [
+      {
+        "_id": "9f2b1c11-3718-44e9-a255-081c89c165f5",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "Kombos",
+        "status": "NOT_DEPLOYED",
+        "isMainTheme": true,
+        "domainKey": "bixuv",
+        "themeId": "64e2bf75-b244-4d35-a172-eee34b5ef099",
+        "themeVersionId": "440045c9-c555-4f0b-ab47-be993944db30",
+        "id": "9f2b1c11-3718-44e9-a255-081c89c165f5"
+      },
+      {
+        "_id": "6398b08f-7481-4d4e-a1ac-0b97378f6315",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "Ozy X Retodi",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "pn0hl",
+        "themeId": "57225e07-aa38-4d38-9688-f6730ee16143",
+        "themeVersionId": "21f4db57-0b45-4493-84ae-f8204497f733",
+        "id": "6398b08f-7481-4d4e-a1ac-0b97378f6315"
+      },
+      {
+        "_id": "ab50ee21-7e41-435f-8f26-d0f1d096b0ae",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "IZO",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "ohq38",
+        "themeId": "9e2ef8d4-61d2-4301-9281-11085e9d009a",
+        "themeVersionId": "c1779107-f689-450d-aa98-600b39befa48",
+        "id": "ab50ee21-7e41-435f-8f26-d0f1d096b0ae"
+      },
+      {
+        "_id": "9a535c13-01e3-4489-b9b1-aa963b1416df",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "arel medikal X ali retodi",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "rwh09",
+        "themeId": "57225e07-aa38-4d38-9688-f6730ee16143",
+        "themeVersionId": "21f4db57-0b45-4493-84ae-f8204497f733",
+        "id": "9a535c13-01e3-4489-b9b1-aa963b1416df"
+      },
+      {
+        "_id": "a004c7be-f72c-461d-92af-909a59404c61",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "test",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "3i1pe",
+        "themeId": "26b5047f-9b46-4be1-ab23-4243174e714d",
+        "themeVersionId": "c0a38391-a9d8-4db0-814d-4753bd630b23",
+        "id": "a004c7be-f72c-461d-92af-909a59404c61"
+      },
+      {
+        "_id": "0f7e0b26-33d8-400b-bbf4-efc2bcf09bc0",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "tes2",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "402pu",
+        "themeId": "ffddfc61-6363-4dea-9306-ca9c9bd807c0",
+        "themeVersionId": "5bc5b615-842c-4064-87ac-c2025e3b5747",
+        "id": "0f7e0b26-33d8-400b-bbf4-efc2bcf09bc0"
+      },
+      {
+        "_id": "3a204e94-132f-47a3-b33f-58f1d156db77",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "test3",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "hd7u0",
+        "themeId": "41fba467-0432-4cd7-a127-77d4f01740bd",
+        "themeVersionId": "10648a30-3024-4a38-853c-c8e4a750c462",
+        "id": "3a204e94-132f-47a3-b33f-58f1d156db77"
+      },
+      {
+        "_id": "53a5f75c-0a0a-4b4d-957d-bc1ba217d3b8",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "arel medikal X ali ",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "tj1wf",
+        "themeId": "57225e07-aa38-4d38-9688-f6730ee16143",
+        "themeVersionId": "5bdb48b4-44f0-4f10-b04f-07f7bfadef5a",
+        "id": "53a5f75c-0a0a-4b4d-957d-bc1ba217d3b8"
+      },
+      {
+        "_id": "27c4a14c-8623-4a7c-ab21-5efe036b9075",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "retodi-test",
+        "status": "NOT_DEPLOYED",
+        "isMainTheme": false,
+        "type": 2,
+        "domainKey": "k0w8i",
+        "id": "27c4a14c-8623-4a7c-ab21-5efe036b9075"
+      },
+      {
+        "_id": "4feef6cb-5a0d-4826-adec-6dd189e86c83",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "lıhfıef",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "fkxgq",
+        "themeId": "57225e07-aa38-4d38-9688-f6730ee16143",
+        "themeVersionId": "5bdb48b4-44f0-4f10-b04f-07f7bfadef5a",
+        "id": "4feef6cb-5a0d-4826-adec-6dd189e86c83"
+      },
+      {
+        "_id": "7f58fdd7-622a-489f-9cb3-0a804391fbbd",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "ALİ X FİLTEKS",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "78pww",
+        "themeId": "57225e07-aa38-4d38-9688-f6730ee16143",
+        "themeVersionId": "5bdb48b4-44f0-4f10-b04f-07f7bfadef5a",
+        "id": "7f58fdd7-622a-489f-9cb3-0a804391fbbd"
+      },
+      {
+        "_id": "f14c66ef-acce-4c77-8bd7-be05541b74c7",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "1",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "mhpo6",
+        "themeId": "41fba467-0432-4cd7-a127-77d4f01740bd",
+        "themeVersionId": "6960ad09-22ec-479c-8eb5-5d70640fa929",
+        "id": "f14c66ef-acce-4c77-8bd7-be05541b74c7"
+      },
+      {
+        "_id": "b9f00bfc-ea3c-40d0-a0e6-cde4b9d282bf",
+        "createdAt": "2026-02-02T10:25:33.599Z",
+        "updatedAt": "2026-02-02T10:25:33.599Z",
+        "deleted": false,
+        "name": "kenzo",
+        "status": "READY",
+        "isMainTheme": false,
+        "type": 1,
+        "domainKey": "qhruc",
+        "themeId": "57225e07-aa38-4d38-9688-f6730ee16143",
+        "themeVersionId": "5bdb48b4-44f0-4f10-b04f-07f7bfadef5a",
+        "id": "b9f00bfc-ea3c-40d0-a0e6-cde4b9d282bf"
+      },
+      {
+        "_id": "d9c36a58-5ce2-42f8-8088-c91df2253149",
+        "deleted": false,
+        "name": "ÖĞRENME",
+        "status": "NOT_DEPLOYED",
+        "isMainTheme": false,
+        "type": 2,
+        "domainKey": "ijpci",
+        "createdAt": "2026-02-06T21:11:56.468Z",
+        "updatedAt": "2026-02-06T21:11:56.468Z",
+        "id": "d9c36a58-5ce2-42f8-8088-c91df2253149"
+      },
+      {
+        "_id": "609ab864-1b42-49fc-8b0c-47d5b024f6f2",
+        "deleted": false,
+        "name": "11111111111111",
+        "status": "NOT_DEPLOYED",
+        "isMainTheme": false,
+        "type": 2,
+        "domainKey": "rv3ys",
+        "createdAt": "2026-02-06T21:14:05.332Z",
+        "updatedAt": "2026-02-06T21:14:05.332Z",
+        "id": "609ab864-1b42-49fc-8b0c-47d5b024f6f2"
+      },
+      {
+        "_id": "1e6472f3-2b7e-48bd-a34d-ff840a1913a8",
+        "deleted": false,
+        "name": "9",
+        "status": "NOT_DEPLOYED",
+        "isMainTheme": false,
+        "type": 2,
+        "domainKey": "zpfbk",
+        "createdAt": "2026-02-06T21:23:04.385Z",
+        "updatedAt": "2026-02-06T21:23:04.385Z",
+        "id": "1e6472f3-2b7e-48bd-a34d-ff840a1913a8"
+      },
+      {
+        "_id": "cfc8ce78-dacf-46d0-9634-797ca82a7c88",
+        "deleted": false,
+        "name": "9",
+        "status": "NOT_DEPLOYED",
+        "isMainTheme": false,
+        "type": 2,
+        "domainKey": "fvfwt",
+        "createdAt": "2026-02-06T21:24:27.863Z",
+        "updatedAt": "2026-02-06T21:24:27.863Z",
+        "id": "cfc8ce78-dacf-46d0-9634-797ca82a7c88"
+      }
+    ],
+    "indexPageSeoSettings": [],
+    "socialLoginSettings": [],
+    "metaTemplates": [],
+    "createdAt": "2026-01-27T07:03:04.112Z",
+    "updatedAt": "2026-02-06T21:24:27.864Z",
+    "__v": 16,
+    "id": "ef275b07-588b-4815-b5c4-0b85d79b387f"
+  },
+  "salesChannel": {
+    "id": "355098c1-06de-4940-979f-09eb68061321",
+    "merchantId": "286ac2d6-3c23-4066-9090-dfae890a3bb6",
+    "deleted": false,
+    "name": "dev-alideneme",
+    "type": "STOREFRONT",
+    "stockLocations": [
+      {
+        "id": "54a28ae6-c658-45ea-8e0b-7a6f0e3eaa0d",
+        "order": 1
+      }
+    ]
+  },
+  "localizationMap": {
+    "47865b2b-d19e-44cd-8c91-125e39e9ee32": "/localizations/9f2b1c11-3718-44e9-a255-081c89c165f5_tr.json"
+  },
+  "customerSettings": null,
+  "domain": "undefined.myikas.com",
+  "customerReviewSettings": null,
+  "productBackInStockSettings": null,
+  "storefrontJSScripts": [],
+  "merchantSettings": {
+    "merchantName": "dev-alideneme",
+    "currencyCode": "TRY",
+    "defaultLocale": "tr",
+    "region": "TR",
+    "storeName": "dev-alideneme",
+    "merchantId": "286ac2d6-3c23-4066-9090-dfae890a3bb6"
+  },
+  "custom": {
+    "hasStoreStockStatusSupport": false
+  },
+  "storefrontPopups": [],
+  "loyaltyPrograms": []
+}

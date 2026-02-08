@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(yarn add:*)",
+      "Bash(npx tailwindcss init -p)",
+      "Bash(yarn tailwindcss:*)",
+      "Bash(yarn remove:*)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(powershell -Command:*)",
+      "WebFetch(domain:ikas.dev)"
+    ]
+  }
+}
