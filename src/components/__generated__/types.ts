@@ -4,6 +4,8 @@ import {
 	IkasSlider,
 	IkasProductList,
 	IkasCategory,
+	IkasVideo,
+	IkasProduct,
 } from "@ikas/storefront"
 
 export enum TextPosition{ 
@@ -13,6 +15,29 @@ export enum TextPosition{
 	"top" = "top",
 	"middle" = "middle",
 	"bottom" = "bottom",
+};
+
+export enum ProductAspectRatio{ 
+	"_1:1 " = "1:1 ",
+	"_3:4" = "3:4",
+};
+
+export enum GridSpacing{ 
+	"_1" = "1",
+	"_2" = "2",
+	"_3" = "3",
+};
+
+export enum EditorialTextPosition{ 
+	"top_left	" = "top_left	",
+	"top_center	" = "top_center	",
+	"top_right	" = "top_right	",
+	"middle_left	" = "middle_left	",
+	"middle_center	" = "middle_center	",
+	"middle_right	" = "middle_right	",
+	"bottom_left	" = "bottom_left	",
+	"bottom_center	" = "bottom_center	",
+	"bottom_right	" = "bottom_right	",
 };
 
 export type HeaderProps = {
@@ -58,6 +83,27 @@ export type HeaderProps = {
 	mobileBreakpoint?: IkasSlider;
 	mobileMenuBgColor?: string;
 	mobileLogoCenter?: boolean;
+	drawerWidth?: IkasSlider;
+	drawerOverlayOpacity?: IkasSlider;
+	searchInputRadius?: IkasSlider;
+	suggestionFontSize?: IkasSlider;
+	drawerBgColor?: string;
+	searchInputBgColor?: string;
+	searchIconColor?: string;
+	suggestionsTitleColor?: string;
+	recentlyViewedTitleColor?: string;
+	badgeBgColorInSearch?: string;
+	badgeTextColorInSearch?: string;
+	searchCardBgColor?: string;
+	suggestionsTitle?: string;
+	suggestionColors?: string;
+	recentlyViewedTitle?: string;
+	searchSuggestions?: IkasNavigationLink[];
+	showRecentlyViewed?: boolean;
+	showBadgeInSearch?: boolean;
+	showWishlistInSearch?: boolean;
+	showColorSwatchesInSearch?: boolean;
+	showAddToCartInSearch?: boolean;
 };
 
 export type ProductListingProps = {
@@ -76,6 +122,14 @@ export type ProductListingProps = {
 	showProductCount?: boolean;
 	showCategoryDescription?: boolean;
 	productsPerPage?: IkasSlider;
+	showInlineBanners?: boolean;
+	inlineBanner1?: IkasImage;
+	inlineBanner1Position?: IkasSlider;
+	inlineBanner2?: IkasImage;
+	inlineBanner2Position?: IkasSlider;
+	productAspectRatio?: ProductAspectRatio;
+	gridSpacing?: GridSpacing;
+	categoryAutoStyling?: boolean;
 };
 
 export type HeroBannerProps = {
@@ -99,6 +153,19 @@ export type ProductSliderProps = {
 	bgColor?: string;
 	showArrows?: boolean;
 	autoplay?: boolean;
+	showProductName?: boolean;
+	productNameColor?: string;
+	showPrice?: boolean;
+	priceColor?: string;
+	showColorSwatches?: boolean;
+	showAddToCart?: boolean;
+	cardBgColor?: string;
+	seeAllLink?: IkasNavigationLink;
+	seeAllLabel?: string;
+	cardWidth?: IkasSlider;
+	showBadge?: boolean;
+	badgeBgColor?: string;
+	badgeTextColor?: string;
 };
 
 export type CategoryBannersProps = {
@@ -183,5 +250,190 @@ export type FooterProps = {
 	copyrightText?: string;
 	bgColor?: string;
 	textColor?: string;
+};
+
+export type FullScreenImageBannerProps = {
+	image?: IkasImage;
+	imageHeight?: IkasSlider;
+	title?: string;
+	titleColor?: string;
+	subtitle?: string;
+	subtitleColor?: string;
+	buttonLabel?: string;
+	buttonLink?: IkasNavigationLink;
+	buttonColor?: string;
+	buttonTextColor?: string;
+	textPosition?: TextPosition;
+};
+
+export type FullScreenVideoBannerProps = {
+	videoUrl?: string;
+	autoplay?: boolean;
+	loop?: boolean;
+	muted?: boolean;
+	title?: string;
+	titleColor?: string;
+	subtitle?: string;
+	subtitleColor?: string;
+	buttonLabel?: string;
+	buttonLink?: IkasNavigationLink;
+	buttonColor?: string;
+	buttonTextColor?: string;
+	textPosition?: TextPosition;
+};
+
+export type DualBannerProps = {
+	leftImage?: IkasImage;
+	leftTitle?: string;
+	leftTitleColor?: string;
+	leftTextPosition?: TextPosition;
+	leftLink1Label?: string;
+	leftLink1?: IkasNavigationLink;
+	leftLink2Label?: string;
+	leftLink2?: IkasNavigationLink;
+	leftLink3Label?: string;
+	leftLink3?: IkasNavigationLink;
+	rightImage?: IkasImage;
+	rightTitle?: string;
+	rightTitleColor?: string;
+	rightTextPosition?: TextPosition;
+	rightLink1Label?: string;
+	rightLink1?: IkasNavigationLink;
+	rightLink2Label?: string;
+	rightLink2?: IkasNavigationLink;
+	rightLink3Label?: string;
+	rightLink3?: IkasNavigationLink;
+	bannerHeight?: IkasSlider;
+	linkColor?: string;
+	linkFontSize?: IkasSlider;
+	gap?: IkasSlider;
+	leftVideoUrl?: string;
+	rightVideoUrl?: string;
+	leftVideo?: IkasVideo;
+	rightVideo?: IkasVideo;
+};
+
+export type TextBoxProps = {
+	text?: string;
+	textColor?: string;
+	fontSize?: IkasSlider;
+	textAlign?: TextPosition;
+	uppercase?: boolean;
+	bgColor?: string;
+	height?: IkasSlider;
+	paddingX?: IkasSlider;
+	paddingY?: IkasSlider;
+	letterSpacing?: IkasSlider;
+	lineHeight?: IkasSlider;
+};
+
+export type _8gridProps = {
+	card1Image?: IkasImage;
+	card1Title?: string;
+	card1Link?: IkasNavigationLink;
+	card2Image?: IkasImage;
+	card2Title?: string;
+	card2Link?: IkasNavigationLink;
+	card3Image?: IkasImage;
+	card3Title?: string;
+	card3Link?: IkasNavigationLink;
+	card4Image?: IkasImage;
+	card4Title?: string;
+	card4Link?: IkasNavigationLink;
+	card5Image?: IkasImage;
+	card5Title?: string;
+	card5Link?: IkasNavigationLink;
+	card6Image?: IkasImage;
+	card6Title?: string;
+	card6Link?: IkasNavigationLink;
+	card7Image?: IkasImage;
+	card7Title?: string;
+	card7Link?: IkasNavigationLink;
+	card8Image?: IkasImage;
+	card8Title?: string;
+	card8Link?: IkasNavigationLink;
+	bgColor?: string;
+	titleColor?: string;
+	linkLabel?: string;
+	linkColor?: string;
+	columns?: IkasSlider;
+	gap?: IkasSlider;
+	cardHeight?: IkasSlider;
+};
+
+export type ProductDetailProps = {
+	product?: IkasProduct;
+	imageBgColor?: string;
+	showBreadcrumb?: boolean;
+	showWishlist?: boolean;
+	showSizeGuide?: boolean;
+	showComposition?: boolean;
+	showDeliveryInfo?: boolean;
+	deliveryText?: string;
+	returnText?: string;
+	buttonBgColor?: string;
+	buttonTextColor?: string;
+};
+
+export type AccountProps = {
+	pageTitle?: string;
+	emptyMessage?: string;
+	basedOnTitle?: string;
+	basedOnBgColor?: string;
+	cardBgColor?: string;
+	showColorSwatches?: boolean;
+	showAddToCart?: boolean;
+	showWishlistInRecs?: boolean;
+};
+
+export type CartPageProps = {
+	title?: string;
+	continueShoppingText?: string;
+	emptyCartMessage?: string;
+	removeText?: string;
+	subtotalLabel?: string;
+	estimatedTotalLabel?: string;
+	orderButtonText?: string;
+	promoCodeLabel?: string;
+	bgColor?: string;
+	titleColor?: string;
+	textColor?: string;
+	orderButtonBgColor?: string;
+	orderButtonTextColor?: string;
+	showPromoCode?: boolean;
+	showColorInfo?: boolean;
+	showSizeSelector?: boolean;
+	showDeliveryIcons?: boolean;
+};
+
+export type EditorialSplitProps = {
+	leftImage?: IkasImage;
+	leftVideoUrl?: string;
+	leftTitle?: string;
+	leftTitleColor?: string;
+	leftDescription?: string;
+	leftDescriptionColor?: string;
+	leftTextPosition?: EditorialTextPosition;
+	leftLink1Label?: string;
+	leftLink1?: IkasNavigationLink;
+	leftLink2Label?: string;
+	leftLink2?: IkasNavigationLink;
+	leftLinkColor?: string;
+	leftBgColor?: string;
+	rightImage?: IkasImage;
+	rightVideoUrl?: string;
+	rightTitle?: string;
+	rightTitleColor?: string;
+	rightDescription?: string;
+	rightDescriptionColor?: string;
+	rightTextPosition?: EditorialTextPosition;
+	rightLink1Label?: string;
+	rightLink1?: IkasNavigationLink;
+	rightLink2?: IkasNavigationLink;
+	rightLinkColor?: string;
+	rightBgColor?: string;
+	componentHeight?: IkasSlider;
+	gap?: IkasSlider;
+	rightLink2Label?: string;
 };
 

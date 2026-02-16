@@ -11,6 +11,7 @@ const withTM = require("next-transpile-modules")([
 ]);
 
 const config = {
+  
   i18n: {
     defaultLocale: "en",
     locales: ["en"],

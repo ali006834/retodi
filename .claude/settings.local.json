@@ -9,7 +9,9 @@
       "Bash(netstat:*)",
       "Bash(findstr:*)",
       "Bash(powershell -Command:*)",
-      "WebFetch(domain:ikas.dev)"
+      "WebFetch(domain:ikas.dev)",
+      "WebFetch(domain:www.kenzo.com)",
+      "Bash(grep -o \"IkasProductListParams\\\\|productListPropValue\\\\|SEARCH.*constructor\\\\|new IkasProductList\" node_modules/@ikas/storefront-next/build/*.js)"
     ]
   }
 }
